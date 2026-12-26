@@ -91,7 +91,7 @@ if not st.session_state.ad_dismissed:
 
 st.divider()
 with st.container():
-    st.image(img, caption="SLOT 1 - ₹59,999", use_container_width=True)
+    st.image("ooem.png", caption="SLOT 1 - ₹59,999", use_container_width=True)
 st.divider()
 
 col1,col2,col3,col4,col5=st.columns(5)
