@@ -9,6 +9,33 @@ st.set_page_config(
 st.markdown(
     """
     <style>
+    /* Keep Streamlit column rows horizontal on mobile */
+    @media (max-width: 768px) {
+        [data-testid="stHorizontalBlock"] {
+            flex-direction: row !important;
+            flex-wrap: nowrap !important;
+            overflow-x: auto !important;
+            gap: 0.5rem !important;
+            -webkit-overflow-scrolling: touch;
+        }
+        [data-testid="stHorizontalBlock"] > [data-testid="column"] {
+            min-width: 240px !important;
+            flex: 0 0 auto !important;
+        }
+        .block-container {
+            padding-left: 0.75rem !important;
+            padding-right: 0.75rem !important;
+            padding-top: 1rem !important;
+        }
+    }
+    </style>
+    """,
+    unsafe_allow_html=True,
+)
+
+st.markdown(
+    """
+    <style>
     /* Green Cart button (key="cart-button") */
     .st-key-cart-button button,
     [class*="st-key-cart-button"] button {
