@@ -61,6 +61,32 @@ def next_order_id(orders: list[dict]) -> int:
     max_id = max(int(order.get("unique_id", 0)) for order in orders)
     return max_id + 1
 
+st.markdown(
+    """
+    <style>
+    /* Keep Streamlit column rows horizontal on mobile */
+    @media (max-width: 768px) {
+        [data-testid="stHorizontalBlock"] {
+            flex-direction: row !important;
+            flex-wrap: nowrap !important;
+            overflow-x: auto !important;
+            gap: 0.5rem !important;
+            -webkit-overflow-scrolling: touch;
+        }
+        [data-testid="stHorizontalBlock"] > [data-testid="column"] {
+            min-width: 240px !important;
+            flex: 0 0 auto !important;
+        }
+        .block-container {
+            padding-left: 0.75rem !important;
+            padding-right: 0.75rem !important;
+            padding-top: 1rem !important;
+        }
+    }
+    </style>
+    """,
+    unsafe_allow_html=True,
+)
 
 st.markdown(
     """
