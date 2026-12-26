@@ -61,7 +61,7 @@ st.markdown(
 
 st.set_page_config(page_title="Ramadan Food Fair",page_icon="🌙",layout='wide')
 
-st.title("Ramadan Food Fair")
+st.title("Souq Ramazan")
 
 if "ad_dismissed" not in st.session_state:
     st.session_state.ad_dismissed = False
